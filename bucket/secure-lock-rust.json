@@ -1,0 +1,32 @@
+{
+  "version": "0.0.0",
+  "description": "Audit Composer, npm, pnpm, bun and yarn lockfiles for known vulnerabilities and safe updates.",
+  "homepage": "https://github.com/jeffersongoncalves/secure-lock-rust",
+  "license": "MIT",
+  "notes": "Installs as `secure-lock`. Run `composer global remove jeffersongoncalves/secure-lock-cli` first if you have the PHP version.",
+  "architecture": {
+    "64bit": {
+      "url": "",
+      "hash": ""
+    },
+    "arm64": {
+      "url": "",
+      "hash": ""
+    }
+  },
+  "bin": "secure-lock.exe",
+  "checkver": "github",
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/jeffersongoncalves/secure-lock-rust/releases/download/$version/secure-lock-rust-$version-x86_64-pc-windows-msvc.zip"
+      },
+      "arm64": {
+        "url": "https://github.com/jeffersongoncalves/secure-lock-rust/releases/download/$version/secure-lock-rust-$version-aarch64-pc-windows-msvc.zip"
+      }
+    },
+    "hash": {
+      "url": "$url.sha256"
+    }
+  }
+}
