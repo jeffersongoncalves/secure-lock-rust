@@ -1,6 +1,6 @@
 [package]
 name = "secure-lock-rust"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2024"
 rust-version = "1.85"
 description = "Audit Composer, npm, pnpm, bun and yarn lockfiles for known vulnerabilities and tell whether an available update actually leaves the vulnerable range."
