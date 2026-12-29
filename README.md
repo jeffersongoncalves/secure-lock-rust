@@ -30,7 +30,7 @@ winget install JeffersonGoncalves.SecureLockRust
 **Cargo**
 
 ```console
-cargo install secure-lock-rust
+cargo install jeffersongoncalves-secure-lock-rust
 ```
 
 **Download**: grab the archive for your machine from [Releases](https://github.com/jeffersongoncalves/secure-lock-rust/releases) (`x86_64-pc-windows-msvc` for most PCs, `aarch64-pc-windows-msvc` for ARM) and put `secure-lock.exe` in a folder on your `PATH`. Linux (static musl) and macOS builds are there too.
